@@ -1,3 +1,4 @@
+# setlocal EnableExtensions EnableDelayedExpansion
 @echo off
 
 setlocal EnableDelayedExpansion
