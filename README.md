@@ -4,7 +4,7 @@ Estos son ejemplos de los libros que estoy leyendo (principalmente de .Net), los
 - Pro ASP.Net Core Identity => _
 - Pro ASP.Net Core 7 => **aspnet7**
 - Full Stack Development with Microsoft Blazor => **blazor**
-- DevExpress => **devexpress**
+- Documentación oficial DevExpress => **devexpress**
 - The Book of Batch Scripting => **batch**
 - Microsoft Visual C# Step by Step 10ed John Sharp => **cssbs**
 - Microsoft 70-483 Programming in C# Second Edition => _
