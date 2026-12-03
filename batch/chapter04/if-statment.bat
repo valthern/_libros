@@ -10,14 +10,16 @@ rem leq     Menor o igual que
 rem gtr     Mayor que
 rem geq     Mayor o igual que
 
+set fecha=02/12/2026
 set today=%DATE%
 
-if %today% equ "24/11/2026"  set event=sestercentennial& set code=ugly
+if %today% equ %fecha%   set event=sestercentennial& set code=ugly
+> con echo %code% %today%
 
-if %today% equ "24/11/2026" (
+if %today% equ %fecha% (
     set event=sestercentennial
     set code=elegant
-    > con echo %today% %code%
+    > con echo %code% %today%
 )
 
 if 0 lss 9 (
